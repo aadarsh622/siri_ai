@@ -1,0 +1,16 @@
+[project]
+name = "nova-ai"
+version = "1.0.0"
+description = "A local voice assistant with Gemini AI fallback"
+requires-python = ">=3.10"
+dependencies = [
+    "SpeechRecognition>=3.10",
+    "sounddevice>=0.5",
+    "google-genai>=1.0",
+]
+
+[project.scripts]
+nova-ai = "nova_ai.app:main"
+
+[tool.setuptools.packages.find]
+include = ["nova_ai*"]

@@ -1,0 +1,2 @@
+"""NOVA voice assistant package."""
+
